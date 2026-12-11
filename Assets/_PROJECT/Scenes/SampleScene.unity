@@ -2636,6 +2636,14 @@ PrefabInstance:
       propertyPath: m_Color.a
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 4763653771323799589, guid: b4d1dcb887af5554d81c392999761dd9, type: 3}
+      propertyPath: m_Name
+      value: MainPanel
+      objectReference: {fileID: 0}
+    - target: {fileID: 4763653771323799589, guid: b4d1dcb887af5554d81c392999761dd9, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5484447530802049181, guid: b4d1dcb887af5554d81c392999761dd9, type: 3}
       propertyPath: m_fontColor.b
       value: 0
@@ -2647,6 +2655,10 @@ PrefabInstance:
     - target: {fileID: 5484447530802049181, guid: b4d1dcb887af5554d81c392999761dd9, type: 3}
       propertyPath: m_fontColor.r
       value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5484447530802049181, guid: b4d1dcb887af5554d81c392999761dd9, type: 3}
+      propertyPath: m_fontColor32.rgba
+      value: 4278190335
       objectReference: {fileID: 0}
     - target: {fileID: 5509228875832239269, guid: b4d1dcb887af5554d81c392999761dd9, type: 3}
       propertyPath: m_Name
